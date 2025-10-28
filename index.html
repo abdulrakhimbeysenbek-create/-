@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>sait</title>
+    <style>
+      body {
+        min-height: 100vh;
+        padding: 0%;
+        margin: 0%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .container {
+        width: 750px;
+        height: 2200px;
+        background-color: rgb(255, 255, 255);
+        box-shadow: 0 20px 60px rgba(0, 17, 255, 0.3);
+        margin-top: 30px;
+        margin-bottom: 30px;
+        position: relative;
+      }
+      .header {
+        display: flex;
+        justify-content: space-between;
+      }
+      .logo {
+        width: 60px;
+        height: 40px;
+        margin-top: 5px;
+        margin-left: 15px;
+      }
+      .about {
+        display: flex;
+        gap: 25px;
+        margin-right: 50px;
+        font-size: 10px;
+        margin-top: 15px;
+        color: rgba(66, 66, 66, 0.757);
+      }
+      .photo1 {
+        width: 350px;
+        position: absolute;
+        top: 70px;
+        right: 45px;
+      }
+      .title {
+        position: absolute;
+        top: 190px;
+        left: 85px;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      .project {
+        color: rgba(90, 90, 90, 0.724);
+      }
+      .birnarse {
+        background-color: rgb(255, 255, 255);
+        width: 100px;
+        height: 35px;
+        font-size: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: absolute;
+        top: 402px;
+        left: 355px;
+      }
+      .grey {
+        width: 750px;
+        position: absolute;
+        top: 250px;
+      }
+      .text {
+        width: 650px;
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 900px;
+        left: 50px;
+        font-family: Arial, Helvetica, sans-serif;
+        color: rgba(26, 26, 26, 0.859);
+      }
+      .day1 {
+        display: flex;
+        flex-direction: row;
+        width: 50%;
+        gap: 20px;
+        margin-left: 10px;
+        margin: 10px;
+      }
+
+      .day2 {
+        display: flex;
+        width: 50%;
+        gap: 20px;
+        margin-right: 5px;
+      }
+      .ekeyi {
+        display: flex;
+        flex-direction: row;
+        gap: 30px;
+      }
+      .text h1 {
+        color: rgba(142, 142, 142, 0.669);
+      }
+      .ekeyi h1 {
+        font-size: 130px;
+        margin-top: 0;
+      }
+      .lorem1 {
+        margin-top: 30px;
+        margin-left: 0px;
+      }
+      .our {
+        position: absolute;
+        top: 1200px;
+        left: 50px;
+        font-family: Arial, Helvetica, sans-serif;
+        color: rgba(142, 142, 142, 0.669);
+      }
+      .area {
+        width: 650px;
+        height: 300px;
+        display: grid;
+        gap: 10px;
+        grid-template-areas:
+          "box1 box1 box1 box1 box2 box2 box2 box2"
+          "box3 box3 box4 box4 box4 box5 box5 box5";
+      }
+      .box {
+        background-color: aqua;
+      }
+      .box1 {
+        background-image: url(photo1.png);
+        background-size: cover;
+        background-repeat: no-repeat;
+        position: relative;
+      }
+      .box2 {
+        background-image: url(photo2.png);
+        background-size: cover;
+        background-repeat: no-repeat;
+      }
+      .box3 {
+        background-image: url(photo3.png);
+        background-size: cover;
+        background-repeat: no-repeat;
+      }
+      .box4 {
+        background-image: url(photo4.png);
+        background-size: cover;
+        background-repeat: no-repeat;
+      }
+      .box5 {
+        background-image: url(photo5.png);
+        background-size: cover;
+        background-repeat: no-repeat;
+      }
+      .ekinarse {
+        position: absolute;
+        left: 20px;
+        top: 110px;
+
+        color: rgb(255, 255, 255);
+      }
+      .botton {
+        background-color: rgb(65, 65, 65);
+        color: white;
+        width: 100px;
+        height: 35px;
+        font-size: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: absolute;
+        right: 0px;
+      }
+      .contact {
+        position: absolute;
+        top: 1700px;
+        left: 50px;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      .contact h1 {
+        font-size: 45px;
+        font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+        margin-bottom: 0;
+        color: rgba(202, 202, 202, 0.716);
+      }
+      .input {
+        display: flex;
+        flex-direction: column;
+      }
+      .input .inp {
+        width: 250px;
+        height: 30px;
+        margin-top: 10px;
+        background-color: rgba(202, 202, 202, 0.514);
+        border: none;
+      }
+      .day {
+        height: 80px;
+        margin-top: 10px;
+        background-color: rgba(202, 202, 202, 0.514);
+      }
+      .img {
+        width: 400px;
+        position: absolute;
+        left: 270px;
+        top: 145px;
+      }
+      .send {
+        background-color: rgb(65, 65, 65);
+        color: rgb(180, 180, 180);
+        width: 100px;
+        height: 35px;
+        font-size: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: absolute;
+      }
+      
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <div class="logo">
+          <img
+            class="logo"
+            src="Снимок экрана 2025-10-25 в 18.10.40 1.png"
+            alt="logo"
+          />
+        </div>
+        <div class="about">
+          <p>MAIN</p>
+          <p>GALLERY</p>
+          <p>PROJECTS</p>
+          <p>CERTIFICATIONS</p>
+          <p>CONTACTS</p>
+        </div>
+      </div>
+      <img src="Rectangle 6.png" alt="photo1" class="photo1" />
+      <div class="title">
+        <h1 class="project">PROJECT</h1>
+        <h1 class="lorum">LORUM</h1>
+      </div>
+      <p class="birnarse">VIEW PROJECT</p>
+      <div class="grey">
+        <img
+          class="grey"
+          src="Снимок экрана 2025-10-25 в 18.52.02.png"
+          alt="photos"
+        />
+      </div>
+      <div class="text">
+        <h1>Main Focus/Mission Statement</h1>
+        <div class="ekeyi">
+          <div class="day1">
+            <h1>1</h1>
+            <p class="lorem1">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Praesentium et officia libero consequatur rem?
+            </p>
+          </div>
+          <div class="day2">
+            <h1>2</h1>
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nemo
+              deserunt quisquam voluptatibus exercitationem ea eveniet
+              perferendis veritatis similique excepturi commodi?
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="our">
+        <h1>Our Projects</h1>
+        <div class="area">
+          <div class="box1" style="grid-area: box1"></div>
+          <div class="box2" style="grid-area: box2"></div>
+          <div class="box3" style="grid-area: box3"></div>
+          <div class="box4" style="grid-area: box4"></div>
+          <div class="box5" style="grid-area: box5"></div>
+        </div>
+        <h1 class="ekinarse">Sample project</h1>
+        <h1 class="botton">ALL PROJECTS</h1>
+      </div>
+      <div class="contact">
+        <h1>Contact Us</h1>
+        <div class="input">
+          <input class="inp" type="text" placeholder="name" />
+          <input class="inp" type="number" placeholder="Phone number" />
+          <input class="inp" type="text" placeholder="E-mail" />
+          <input class="inp" type="text" placeholder="Interested in" />
+          <input class="day" type="text" placeholder="Message" />
+        </div>
+        <img class="img" src="photo6.png" alt="photo" />
+        <h2 class="send">SEND EMAIL</h2>
+      </div>
+      
+
+    </div>
+  </body>
+</html>
